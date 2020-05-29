@@ -1,0 +1,1 @@
+Open dockerfile for build environment images
